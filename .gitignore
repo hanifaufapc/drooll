@@ -1,0 +1,28 @@
+# Gradle dan Android Studio
+.gradle/
+.kotlin/
+.idea/
+build/
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+*.iml
+*.hprof
+
+# Kredensial rilis. Jangan pernah di-commit.
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+keystore.properties
+
+# Hasil build dan berkas sementara
+*.apk
+*.aab
+*.apks
+*.log
+*.tmp
+node_modules/
+.DS_Store
