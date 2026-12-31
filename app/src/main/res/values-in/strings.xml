@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="action_toggle_login">Aktifkan atau matikan Mode Login</string>
+    <string name="login_mode_on">Mode Login Aktif: Navigasi dilonggarkan</string>
+    <string name="login_done">Sudah masuk. Membuka feed…</string>
+    <string name="login_mode_off">Mode Kunci aktif kembali</string>
+    <string name="login_required">Perlu login: tahan ikon tab ini 2 detik</string>
+    <string name="press_back_again">Tekan sekali lagi untuk keluar dari aplikasi</string>
+
+    <string name="settings">Pengaturan</string>
+    <string name="back">Kembali</string>
+    <string name="cancel">Batal</string>
+    <string name="follow_system">Ikuti Sistem</string>
+
+    <string name="section_appearance">Tampilan &amp; Bahasa</string>
+    <string name="theme">Tema Aplikasi</string>
+    <string name="theme_light">Terang</string>
+    <string name="theme_dark">Gelap</string>
+    <string name="language">Bahasa Aplikasi</string>
+
+    <string name="section_region">Region &amp; Bahasa Feed</string>
+    <string name="region">Region Feed</string>
+    <string name="region_default">Default</string>
+    <string name="region_id">Indonesia (ID)</string>
+    <string name="region_en">United States (EN)</string>
+    <string name="region_jp">Jepang (JP)</string>
+    <string name="region_kr">Korea (KR)</string>
+    <string name="region_note">Mengubah bahasa web dan parameter region di alamat. Paling terasa di YouTube Shorts. Isi video di platform lain tetap ditentukan oleh alamat IP dan akun kamu.</string>
+
+    <string name="section_profile">Akses Profil</string>
+    <string name="allow_profile">Izinkan Profil %1$s</string>
+    <string name="profile_note">Membuka profil kreator dan video di dalamnya. Pencarian, Explore, pesan, dan aplikasi lain tetap diblokir. Tekan Back atau ketuk tab yang aktif untuk kembali ke feed.</string>
+
+    <string name="section_media">Media &amp; Data Sesi</string>
+    <string name="auto_unmute">Suara Otomatis</string>
+    <string name="auto_unmute_note">YouTube dan Facebook langsung bersuara</string>
+    <string name="subtle_button">Ikon Pengaturan Samar</string>
+    <string name="subtle_button_note">Ikon di pojok kanan atas dibuat redup saat menonton</string>
+    <string name="reset_session">Reset Sesi %1$s</string>
+    <string name="reset_all">Hapus Semua Sesi</string>
+    <string name="reset_confirm_title">Reset sesi %1$s?</string>
+    <string name="reset_confirm">Kamu akan keluar dari akun %1$s, dan cookie serta cache-nya dihapus.</string>
+    <string name="reset_confirm_youtube">Kamu akan keluar dari YouTube dan akun Google di aplikasi ini, dan cookie serta cache-nya dihapus.</string>
+    <string name="reset_all_confirm_title">Hapus semua sesi?</string>
+    <string name="reset_all_confirm">Kamu akan keluar dari akun di keempat platform, dan semua cookie serta cache dihapus.</string>
+    <string name="reset_action">Hapus</string>
+    <string name="reset_done">Sesi %1$s sudah dihapus</string>
+    <string name="reset_all_done">Semua sesi sudah dihapus</string>
+
+    <string name="reload">Muat Ulang</string>
+    <string name="reloading">Memuat ulang…</string>
+    <string name="notice_login_title">Login diperlukan</string>
+    <string name="notice_login_message">%1$s mewajibkan login untuk memuat video. Feed terbuka sendiri setelah kamu berhasil masuk.</string>
+    <string name="notice_login_action">Login %1$s</string>
+    <string name="notice_offline_title">Tidak ada koneksi</string>
+    <string name="notice_offline_message">Periksa Wi-Fi atau data seluler, lalu coba lagi.</string>
+    <string name="notice_failed_title">Gagal memuat halaman</string>
+    <string name="notice_failed_message">%1$s tidak merespons dengan benar. Coba lagi sebentar lagi.</string>
+    <string name="tab_restored">Tab dimulai ulang setelah ditutup Android</string>
+
+    <string name="section_performance">Performa</string>
+    <string name="memory_saver">Hemat RAM (Batas Tab Aktif)</string>
+    <string name="memory_saver_on">Aktif (Maksimal 2 Tab di Memori)</string>
+    <string name="memory_saver_off">Mati (Semua Tab Siap Pakai)</string>
+    <string name="memory_saver_note">Mati: semua tab disiapkan di latar belakang, jadi pindah tab tanpa menunggu. Aktif: lebih hemat RAM dan kuota, tetapi tab yang paling lama tidak dipakai ditutup saat kamu membuka tab ketiga. Tab dalam Mode Login tidak pernah ditutup.</string>
+
+    <string name="section_watch">Waktu Tonton</string>
+    <string name="watch_today">Ditonton hari ini</string>
+    <string name="watch_progress" tools:ignore="PluralsCandidate">%1$d jam %2$d menit dari %3$d jam (%4$d%%)</string>
+    <string name="watch_reset">Reset Waktu Hari Ini</string>
+    <string name="watch_reset_title">Reset waktu tonton hari ini?</string>
+    <string name="watch_reset_message">Hitungan hari ini dimulai lagi dari nol.</string>
+    <string name="watch_goal_reached" tools:ignore="PluralsCandidate">Target %1$d jam hari ini tercapai!</string>
+    <string name="watch_note">Target harian 12 jam. Hanya waktu menonton yang dihitung, dan mulai lagi dari nol setiap tengah malam.</string>
+
+    <string name="about">Drooll %1$s · dibuat oleh kovenk\ngithub.com/hanifaufapc/drooll\n© 2026 kovenk · Lisensi MIT</string>
+</resources>

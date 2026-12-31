@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Warna tampil diatur @color/tab_icon -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp"
+    android:viewportWidth="24" android:viewportHeight="24">
+    <path android:fillColor="#FFFFFF" android:pathData="M9.59,1.5L14.41,1.5C18.76,1.5 20.69,3.43 20.69,7.78L20.69,16.22C20.69,20.57 18.76,22.5 14.41,22.5L9.59,22.5C5.24,22.5 3.31,20.57 3.31,16.22L3.31,7.78C3.31,3.43 5.24,1.5 9.59,1.5ZM10.28,9.11Q10.07,8.99 9.83,8.99Q9.43,8.99 9.14,9.28Q8.86,9.56 8.86,9.96L8.86,14.16Q8.86,14.4 8.97,14.61Q9.16,14.97 9.54,15.08Q9.93,15.2 10.28,15.01L14.24,12.91Q14.5,12.77 14.64,12.51Q14.83,12.16 14.71,11.78Q14.59,11.39 14.24,11.21Z" />
+</vector>

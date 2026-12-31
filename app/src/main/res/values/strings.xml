@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="app_name" translatable="false">Drooll</string>
+    <string name="tab_tiktok" translatable="false">TikTok</string>
+    <string name="tab_instagram" translatable="false">Instagram</string>
+    <string name="tab_youtube" translatable="false">YouTube</string>
+    <string name="tab_facebook" translatable="false">Facebook</string>
+    <string name="action_toggle_login">Turn Login Mode on or off</string>
+    <string name="login_mode_on">Login Mode on: navigation is relaxed</string>
+    <string name="login_done">Logged in. Opening the feed…</string>
+    <string name="login_mode_off">Locked Mode is back on</string>
+    <string name="login_required">Login needed: hold this tab icon for 2 seconds</string>
+    <string name="press_back_again">Press back again to exit</string>
+
+    <string name="settings">Settings</string>
+    <string name="back">Back</string>
+    <string name="cancel">Cancel</string>
+    <string name="follow_system">Follow system</string>
+
+    <string name="section_appearance">Appearance &amp; language</string>
+    <string name="theme">App theme</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="language">App language</string>
+    <string name="language_id" translatable="false">Indonesia</string>
+    <string name="language_en" translatable="false">English</string>
+
+    <string name="section_region">Feed region &amp; language</string>
+    <string name="region">Feed region</string>
+    <string name="region_default">Default</string>
+    <string name="region_id">Indonesia (ID)</string>
+    <string name="region_en">United States (EN)</string>
+    <string name="region_jp">Japan (JP)</string>
+    <string name="region_kr">Korea (KR)</string>
+    <string name="region_note">Changes the site language and the region parameter in the address. Most noticeable on YouTube Shorts. The videos you get on other platforms still depend on your IP address and account.</string>
+
+    <string name="section_profile">Profile access</string>
+    <string name="allow_profile">Allow %1$s profiles</string>
+    <string name="profile_note">Opens creator profiles and the videos inside them. Search, Explore, messages, and other apps stay blocked. Press back or tap the active tab to return to the feed.</string>
+
+    <string name="section_media">Media &amp; session data</string>
+    <string name="auto_unmute">Automatic sound</string>
+    <string name="auto_unmute_note">YouTube and Facebook start with sound on</string>
+    <string name="subtle_button">Subtle settings icon</string>
+    <string name="subtle_button_note">Fades the icon in the top right corner while watching</string>
+    <string name="reset_session">Reset %1$s session</string>
+    <string name="reset_all">Clear all sessions</string>
+    <string name="reset_confirm_title">Reset %1$s session?</string>
+    <string name="reset_confirm">You will be logged out of %1$s, and its cookies and cache will be deleted.</string>
+    <string name="reset_confirm_youtube">You will be logged out of YouTube and the Google account in this app, and their cookies and cache will be deleted.</string>
+    <string name="reset_all_confirm_title">Clear all sessions?</string>
+    <string name="reset_all_confirm">You will be logged out of all four platforms, and all cookies and cache will be deleted.</string>
+    <string name="reset_action">Clear</string>
+    <string name="reset_done">%1$s session cleared</string>
+    <string name="reset_all_done">All sessions cleared</string>
+
+    <string name="reload">Reload</string>
+    <string name="reloading">Reloading…</string>
+    <string name="notice_login_title">Login required</string>
+    <string name="notice_login_message">%1$s requires you to log in before it loads any videos. The feed opens by itself once you are logged in.</string>
+    <string name="notice_login_action">Log in to %1$s</string>
+    <string name="notice_offline_title">No connection</string>
+    <string name="notice_offline_message">Check your Wi-Fi or mobile data, then try again.</string>
+    <string name="notice_failed_title">Couldn’t load the page</string>
+    <string name="notice_failed_message">%1$s didn’t respond properly. Try again in a moment.</string>
+    <string name="tab_restored">Tab restarted after Android closed it</string>
+
+    <string name="section_performance">Performance</string>
+    <string name="memory_saver">Memory saver (active tab limit)</string>
+    <string name="memory_saver_on">On (at most 2 tabs in memory)</string>
+    <string name="memory_saver_off">Off (all tabs ready)</string>
+    <string name="memory_saver_note">Off: every tab is prepared in the background, so switching never waits. On: saves RAM and data, but the tab you haven’t used for longest is closed when you open a third one. Tabs in Login Mode are never closed.</string>
+
+    <string name="section_watch">Watch time</string>
+    <string name="watch_today">Watched today</string>
+    <string name="watch_progress" tools:ignore="PluralsCandidate">%1$d hr %2$d min of %3$d hr (%4$d%%)</string>
+    <string name="watch_reset">Reset today’s time</string>
+    <string name="watch_reset_title">Reset today’s watch time?</string>
+    <string name="watch_reset_message">Today’s count starts again from zero.</string>
+    <string name="watch_goal_reached" tools:ignore="PluralsCandidate">%1$d-hour goal reached today!</string>
+    <string name="watch_note">Your daily goal is 12 hours. Only time spent watching counts, and it starts over at midnight.</string>
+
+    <!-- %1$s: versi. -->
+    <string name="about">Drooll %1$s · made by kovenk\ngithub.com/hanifaufapc/drooll\n© 2026 kovenk · MIT License</string>
+</resources>

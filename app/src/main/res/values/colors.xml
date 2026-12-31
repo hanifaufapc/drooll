@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Mode Terang; pasangan gelapnya di values-night. Area video selalu hitam di kedua mode. -->
+<resources>
+    <color name="black">#000000</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="card">#F4F4F5</color>
+    <color name="divider">#E4E4E7</color>
+    <color name="text_primary">#0A0A0A</color>
+    <color name="text_secondary">#5F5F66</color>
+    <color name="danger">#C62828</color>
+    <color name="icon">#000000</color>
+    <color name="icon_inactive">#9E9E9E</color>
+    <color name="switch_thumb_off">#FFFFFF</color>
+    <color name="login_accent">#FFB300</color>
+    <!-- Tombol pengaturan melayang di atas video, jadi tidak ikut tema. -->
+    <color name="overlay_background">#73000000</color>
+    <color name="overlay_icon">#FFFFFF</color>
+</resources>

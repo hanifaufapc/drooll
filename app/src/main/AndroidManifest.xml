@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <!--
+        taskAffinity kosong: aplikasi lain tidak bisa menyisipkan layar tiruannya ke task Drooll (StrandHogg,
+        belum ditutup sistem di Android 8 sampai 10).
+    -->
+    <application
+        android:name=".DroollApp"
+        android:allowBackup="false"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:hardwareAccelerated="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:localeConfig="@xml/locales_config"
+        android:networkSecurityConfig="@xml/network_security_config"
+        android:supportsRtl="true"
+        android:taskAffinity=""
+        android:theme="@style/Theme.Drooll"
+        android:usesCleartextTraffic="false"
+        tools:ignore="UnusedTranslation"
+        tools:targetApi="33">
+
+        <meta-data
+            android:name="app.drooll.channel"
+            android:value="a292ZW5rL2Ryb29sbA==" />
+
+        <!-- WebView tidak mengirim statistik pemakaian ke Google. -->
+        <meta-data
+            android:name="android.webkit.WebView.MetricsOptOut"
+            android:value="true" />
+
+        <!-- configChanges: rotasi/resize tidak boleh me-recreate Activity, karena itu memuat ulang semua WebView. -->
+        <activity
+            android:name=".ui.MainActivity"
+            android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout|keyboard|keyboardHidden|navigation|uiMode|density|fontScale|locale|layoutDirection"
+            android:exported="true"
+            android:launchMode="singleTask"
+            android:theme="@style/Theme.Drooll.Main"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".ui.SettingsActivity"
+            android:exported="false"
+            android:label="@string/settings" />
+
+        <!-- Bawaan androidx untuk alat ukur lewat ADB. Tidak dipakai, dan satu-satunya komponen pustaka yang terbuka keluar. -->
+        <receiver
+            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+            tools:ignore="MissingClass"
+            tools:node="remove" />
+
+        <!-- Menyimpan pilihan bahasa di Android 12 ke bawah; Android 13+ menyimpannya sendiri. -->
+        <service
+            android:name="androidx.appcompat.app.AppLocalesMetadataHolderService"
+            android:enabled="false"
+            android:exported="false">
+            <meta-data
+                android:name="autoStoreLocales"
+                android:value="true" />
+        </service>
+    </application>
+</manifest>

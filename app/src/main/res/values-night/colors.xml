@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="surface">#000000</color>
+    <color name="card">#121212</color>
+    <color name="divider">#1A1A1A</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#A1A1AA</color>
+    <color name="danger">#FF6B6B</color>
+    <color name="icon">#FFFFFF</color>
+    <color name="icon_inactive">#666666</color>
+    <color name="switch_thumb_off">#8A8A90</color>
+</resources>
